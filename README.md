@@ -1,5 +1,7 @@
 ![GIF](assets/chibi_reaper_ordered_preview_800x300.gif)
 
+[![Profile views](https://komarev.com/ghpvc/?username=Ersaoktaviannn&label=PROFILE%20VISITS&color=7c3aed&style=for-the-badge)](https://github.com/Ersaoktaviannn)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ersaoktavian)
 
 <!--
